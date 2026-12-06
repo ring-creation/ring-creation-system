@@ -21,7 +21,7 @@ The design data is shared openly so that anyone can access the system, produce i
 ## License & Attribution (CC BY-SA 4.0)
 
 This work is licensed under the **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)**.  
-View license details: [https://creativecommons.org/licenses/by-sa/4.0/](https://creativecommons.org/licenses/by-sa/4.0/)
+View license details: https://creativecommons.org/licenses/by-sa/4.0/
 
 ### What You Can Do
 - **Share & Commercial Use:** You are free to copy, redistribute, 3D print, and sell items made from these files for any purpose, even commercially.
@@ -29,13 +29,14 @@ View license details: [https://creativecommons.org/licenses/by-sa/4.0/](https://
 
 ### Required Conditions
 1. **Attribution (Credit & QR Tag):** You must give appropriate credit to the original creator and provide a link to this repository. You may not claim the original design or system as your own.
-   - **For physical products (garments, bags, accessories, parts):** Please attach a **QR tag** linking to this repository (`[https://github.com/ring-creation/ring-creation-system](https://github.com/ring-creation/ring-creation-system)`) along with the credit text:  
+   - **For physical products (garments, bags, accessories, parts):** Please attach a **QR tag** linking to this repository (`https://github.com/ring-creation/ring-creation-system`) along with the credit text:  
      `RING CREATION by HIROKI KATAOKA (CC BY-SA 4.0)`
    - **For digital files, posts, or publications:** Include the credit text and URL above.
 2. **ShareAlike:** If you remix, transform, or build upon the material, you must distribute your modified 3D data under the same license (**CC BY-SA 4.0**).
 
 <p align="center">
-  <img width="160" height="160" alt="RING CREATION QR Tag" src="[https://github.com/user-attachments/assets/421fa39f-44e7-4a93-be37-abf7a6074e93](https://github.com/user-attachments/assets/421fa39f-44e7-4a93-be37-abf7a6074e93)" />
+  <img src="https://github.com/user-attachments/assets/421fa39f-44e7-4a93-be37-abf7a6074e93" width="180" height="180" alt="RING CREATION QR Tag" /><br/>
+  <sub><strong>RING CREATION QR Tag</strong> — Scan for 3D data &amp; CC BY-SA 4.0 license</sub>
 </p>
 
 ---
@@ -49,15 +50,14 @@ View license details: [https://creativecommons.org/licenses/by-sa/4.0/](https://
 
 - **商用利用・改変の許可：** 個人利用・商用利用（制作物の販売など）およびデータの改変・アレンジはすべて自由です。
 - **クレジット表記とQRタグの義務（表示）：** 本データを使用して制作・販売・公開する際は、作者名を明記し、自分のオリジナル作品として主張しないことが条件となります。
-  - **実物（衣服・バッグ・パーツ等）を制作・販売する場合：** 本リポジトリ（`[https://github.com/ring-creation/ring-creation-system](https://github.com/ring-creation/ring-creation-system)`）へリンクする **QRタグ** およびクレジット（`RING CREATION by HIROKI KATAOKA / CC BY-SA 4.0`）を製品に添付してください。
+  - **実物（衣服・バッグ・パーツ等）を制作・販売する場合：** 本リポジトリ（`https://github.com/ring-creation/ring-creation-system`）へリンクする **QRタグ** およびクレジット（`RING CREATION by HIROKI KATAOKA / CC BY-SA 4.0`）を製品に添付してください。
   - **データ公開・SNS等での発信時：** 上記クレジット表記とリポジトリURLを明記してください。
 - **同じライセンスでの継承（継承）：** 本データを改変して新しい3Dデータを公開する場合は、必ず同じ **CC BY-SA 4.0** ライセンスを適用してください。
 
 <p align="center">
-  <img width="160" height="160" alt="RING CREATION QR Tag" src="[https://github.com/user-attachments/assets/421fa39f-44e7-4a93-be37-abf7a6074e93](https://github.com/user-attachments/assets/421fa39f-44e7-4a93-be37-abf7a6074e93)" />
+  <img src="https://github.com/user-attachments/assets/421fa39f-44e7-4a93-be37-abf7a6074e93" width="180" height="180" alt="RING CREATION QR Tag" /><br/>
+  <sub><strong>RING CREATION QR Tag</strong> — 3Dデータ・CC BY-SA 4.0 ライセンス詳細</sub>
 </p>
-
-
 <!--
 **ring-creation/ring-creation** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
