@@ -54,10 +54,6 @@ View license details: https://creativecommons.org/licenses/by-sa/4.0/
   - **データ公開・SNS等での発信時：** 上記クレジット表記とリポジトリURLを明記してください。
 - **同じライセンスでの継承（継承）：** 本データを改変して新しい3Dデータを公開する場合は、必ず同じ **CC BY-SA 4.0** ライセンスを適用してください。
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/421fa39f-44e7-4a93-be37-abf7a6074e93" width="180" height="180" alt="RING CREATION QR Tag" /><br/>
-  <sub><strong>RING CREATION QR Tag</strong> — 3Dデータ・CC BY-SA 4.0 ライセンス詳細</sub>
-</p>
 <!--
 **ring-creation/ring-creation** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
