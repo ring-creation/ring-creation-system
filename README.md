@@ -1,3 +1,4 @@
+Markdown
 # RING CREATION NETWORK — Open-Source Fashion System
 
 **Ring Creation Network** is an open-source modular fashion system built around interlocking rings.
@@ -53,7 +54,6 @@ View license details: https://creativecommons.org/licenses/by-sa/4.0/
   - **実物（衣服・バッグ・パーツ等）を制作・販売する場合：** 本リポジトリ（`https://github.com/ring-creation/ring-creation-system`）へリンクする **QRタグ** およびクレジット（`RING CREATION NETWORK by HIROKI KATAOKA / CC BY-SA 4.0`）を製品に添付してください。
   - **データ公開・SNS等での発信時：** 上記クレジット表記とリポジトリURLを明記してください。
 - **同じライセンスでの継承（継承）：** 本データを改変して新しい3Dデータを公開する場合は、必ず同じ **CC BY-SA 4.0** ライセンスを適用してください。
-
 
 <!--
 **ring-creation/ring-creation** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
